@@ -1,0 +1,61 @@
+---
+document_id: "university_art_history_en:sources"
+series_id: "university_art_history_en:_index"
+series_part: 30
+document_version: "1.0.1"
+created: "2026-11-28"
+updated: "2026-12-01"
+title: "Sources – Art History"
+author: "Stephan Kühn"
+document_type: "Sources"
+project_name: "Learning Courses"
+course: "Art History"
+language: "en"
+group: "Art History"
+study_level: "Bachelor foundations"
+study_role: "Core pathway"
+categories: ["Education/Learning Courses", "University/Art History"]
+keywords: ["Art History"]
+website: "https://monowlith.com"
+github: "https://github.com/monowlith-com/learning-courses-university-art-history-en"
+license: "CC BY-NC-SA 4.0 International"
+---
+
+# Sources – Art History {#quellenverzeichnis}
+
+## University curricula {#S1}
+
+- [Freie Universität Berlin – Bachelorstudiengang Kunstgeschichte](https://www.geschkult.fu-berlin.de/e/khi/lehre_studium/ba/index.html) · Undergraduate profile and regional pathways · Last accessed: 2026-11-28 · Used in [Study path](50-Study-Path.md)
+- [Universität Heidelberg – Modulhandbuch im Studiengang B.A. Europäische Kunstgeschichte](https://www.uni-heidelberg.de/md/zegk/iek/medien/mhb_bek_fassung2020.pdf) · Outcomes and structure of European Art History · Last accessed: 2026-11-28 · Used in [M13-L1 – Capstone I: comparative object study](30-M13-L01.md), [Study path](50-Study-Path.md) · [Introduction](10-Introduction.md)
+- [University of Oxford – First Year (Prelims)](https://www.hoa.ox.ac.uk/first-year-prelims) · Introductory methods, architecture and object-based work · Last accessed: 2026-11-28 · Used in [M13-L1 – Capstone I: comparative object study](30-M13-L01.md), [Study path](50-Study-Path.md) · [Introduction](10-Introduction.md)
+- [University College London – BA Modules 2026–27](https://www.ucl.ac.uk/social-historical-sciences/art-history/study/undergraduate/ba-modules-2026-27) · Thematic and methods modules and the materials pathway · Last accessed: 2026-11-28 · Used in [M13-L2 – Capstone II: exhibition text and review](30-M13-L02.md), [Study path](50-Study-Path.md)
+- [Freie Universität Berlin – Master Kunstgeschichte im globalen Kontext: Aufbau](https://www.fu-berlin.de/studium/studienangebot/master/kunstgeschichte_europa_amerika/_inhaltselemente/aufbau/index.html) · Master’s structure, specialisation and project work · Last accessed: 2026-11-28 · Used in [M12-L1 – Canon and institution: feminist and social-historical questions](30-M12-L01.md), [Study path](50-Study-Path.md) · [Introduction](10-Introduction.md)
+
+## Subject sources and collection records {#S2}
+
+- [J. Paul Getty Museum – Understanding Formal Analysis](https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html) · Elements and relationships in formal analysis · Last accessed: 2026-11-28 · Used in [M1-L1 – Looking, describing and interpreting](30-M01-L01.md), [M1-L2 – Iconography and historical interpretation](30-M01-L02.md) · [Introduction](10-Introduction.md)
+- [Getty Conservation Institute – Technical Studies](https://www.getty.edu/conservation-institute/science/technical-studies/) · Technical examination of materials and manufacture · Last accessed: 2026-11-28 · Used in [M2-L1 – Supports, layers and technical evidence](30-M02-L01.md), [M11-L2 – Conservation: condition, treatment and documentation](30-M11-L02.md)
+- [Getty – Closer to Van Eyck](https://www.getty.edu/projects/closer-to-van-eyck/) · Dataset of visible and technical images · Last accessed: 2026-11-28 · Used in [M2-L1 – Supports, layers and technical evidence](30-M02-L01.md), [M11-L2 – Conservation: condition, treatment and documentation](30-M11-L02.md), [M12-L2 – Digital collections: data model, derivative and selection bias](30-M12-L02.md) · [Introduction](10-Introduction.md)
+- [Acropolis Museum – The Parthenon Gallery](https://www.theacropolismuseum.gr/en/exhibit-halls/parthenon-gallery) · Arrangement of metopes, frieze and pedimental sculpture · Last accessed: 2026-11-28 · Used in [M2-L2 – Plan, section and the moving viewer](30-M02-L02.md), [M3-L1 – The Parthenon and the organisation of temple imagery](30-M03-L01.md)
+- [The Metropolitan Museum of Art – Boscoreale: Frescoes from the Villa of P. Fannius Synistor](https://www.metmuseum.org/essays/boscoreale-frescoes-from-the-villa-of-p-fannius-synistor) · Villa, frescoes and illusionistic architecture · Last accessed: 2026-11-28 · Used in [M3-L2 – Roman wall painting and imagined space](30-M03-L02.md)
+- [UNESCO World Heritage Centre – Early Christian Monuments of Ravenna](https://whc.unesco.org/en/list/788/) · Ravenna group of monuments, San Vitale and its mosaics · Last accessed: 2026-11-28 · Used in [M4-L1 – San Vitale: mosaic, liturgy and power](30-M04-L01.md)
+- [UNESCO World Heritage Centre – Chartres Cathedral](https://whc.unesco.org/en/list/81/) · Fabric, glazing and documented views of the cathedral · Last accessed: 2026-11-28 · Used in [M2-L2 – Plan, section and the moving viewer](30-M02-L02.md), [M4-L2 – Chartres: structure, glass and medieval space](30-M04-L02.md)
+- [The Metropolitan Museum of Art – Calligraphy in Islamic Art](https://www.metmuseum.org/essays/calligraphy-in-islamic-art) · Scripts, functions and examples on different supports · Last accessed: 2026-11-28 · Used in [M5-L1 – Calligraphy as writing and visual design](30-M05-L01.md)
+- [The Metropolitan Museum of Art – Under the Wave off Kanagawa](https://www.metmuseum.org/art/collection/search/45434) · Image, technique and series of the impression · Last accessed: 2026-11-28 · Used in [M5-L2 – Hokusai and the colour woodblock print](30-M05-L02.md), [M13-L1 – Capstone I: comparative object study](30-M13-L01.md) · [Introduction](10-Introduction.md)
+- [The National Gallery – Linear perspective](https://www.nationalgallery.org.uk/paintings/glossary/linear-perspective) · One-point construction, horizon and vanishing lines · Last accessed: 2026-11-28 · Used in [M6-L1 – The Renaissance and one-point perspective](30-M06-L01.md)
+- [The Metropolitan Museum of Art – Albrecht Dürer: Adam and Eve](https://www.metmuseum.org/art/collection/search/336222) · Catalogue image, dating and process of the engraving · Last accessed: 2026-11-28 · Used in [M6-L2 – Dürer’s engraving: line, state and circulation](30-M06-L02.md), [M13-L1 – Capstone I: comparative object study](30-M13-L01.md) · [Introduction](10-Introduction.md)
+- [Gallerie degli Uffizi – St. Mary Magdalen by Artemisia Gentileschi](https://www.uffizi.it/en/artworks/artemisia-saint-mary-magdalen) · Image, Florentine context and the Magdalen subject · Last accessed: 2026-11-28 · Used in [M7-L1 – Artemisia Gentileschi: light, gesture and commission](30-M07-L01.md)
+- [The Metropolitan Museum of Art – Plaque with Warrior and Attendants](https://www.metmuseum.org/art/collection/search/316393) · Medium, court context and provenance of the plaque · Last accessed: 2026-11-28 · Used in [M8-L1 – Edo court art and the movement of a Benin plaque](30-M08-L01.md), [M11-L1 – Provenance: events, source types and gaps](30-M11-L01.md)
+- [Los Angeles County Museum of Art – Why an Albino? Some Notes On Our New Casta Painting by Miguel Cabrera](https://unframed.lacma.org/node/1552) · Cabrera painting and historical classification in the image · Last accessed: 2026-11-28 · Used in [M8-L2 – Casta painting: series and colonial classification](30-M08-L02.md)
+- [The Metropolitan Museum of Art – Daguerre (1787–1851) and the Invention of Photography](https://www.metmuseum.org/essays/daguerre-1787-1851-and-the-invention-of-photography) · Development, presentation and features of the photographic process · Last accessed: 2026-11-28 · Used in [M9-L1 – Early photography: the daguerreotype as evidence](30-M09-L01.md)
+- [The Metropolitan Museum of Art – Impressionism: Art and Modernity](https://www.metmuseum.org/essays/impressionism-art-and-modernity) · 1874 group exhibition, technique and subjects of modern life · Last accessed: 2026-11-28 · Used in [M9-L2 – Impressionism: brushwork, light and modern surroundings](30-M09-L02.md)
+- [The Metropolitan Museum of Art – Cubism](https://www.metmuseum.org/essays/cubism) · Analytical and synthetic works, examples and collage · Last accessed: 2026-11-28 · Used in [M10-L1 – Cubism: fragmentation, viewpoint and collage](30-M10-L01.md)
+- [The Metropolitan Museum of Art – Marcel Duchamp (1887–1968)](https://www.metmuseum.org/essays/marcel-duchamp-1887-1968) · History and institutional context of the readymades · Last accessed: 2026-11-28 · Used in [M10-L2 – Readymade, institution and work identity](30-M10-L02.md)
+- [The Museum of Modern Art – Readymade](https://www.moma.org/collection/terms/readymade) · Definition and collection examples · Last accessed: 2026-11-28 · Used in [M10-L2 – Readymade, institution and work identity](30-M10-L02.md)
+- [J. Paul Getty Museum – Research on Museum Collection Provenance](https://www.getty.edu/museum/provenance/) · Methods and collection examples of provenance research · Last accessed: 2026-11-28 · Used in [M11-L1 – Provenance: events, source types and gaps](30-M11-L01.md), [M13-L2 – Capstone II: exhibition text and review](30-M13-L02.md)
+- [Smithsonian Institution – Open Access FAQ](https://www.si.edu/openaccess/faq) · Open data, individual media and terms of use · Last accessed: 2026-11-28 · Used in [M12-L2 – Digital collections: data model, derivative and selection bias](30-M12-L02.md), [M13-L2 – Capstone II: exhibition text and review](30-M13-L02.md) · [Introduction](10-Introduction.md)
+- [The Metropolitan Museum of Art – Velázquez: Juan de Pareja (ca. 1608–1670)](https://www.metmuseum.org/art/collection/search/437869) · Image, dating and biography of the sitter · Last accessed: 2026-11-28 · Used in [M7-L2 – Velázquez and Juan de Pareja: portraiture and social position](30-M07-L02.md)
+- [The Museum of Modern Art – Guerrilla Girls](https://www.moma.org/research/library/library-highlights-guerrilla-girls) · Interventions, institutional critiques and publications by the Guerrilla Girls · Last accessed: 2026-11-28 · Used in [M12-L1 – Canon and institution: feminist and social-historical questions](30-M12-L01.md) · [Introduction](10-Introduction.md)
+- [The Metropolitan Museum of Art – Cristoforo Solari: Saint Catherine of Alexandria](https://www.metmuseum.org/art/collection/search/238957) · Object description and the wheel attribute · Last accessed: 2026-11-28 · Used in [M1-L2 – Iconography and historical interpretation](30-M01-L02.md) · [Introduction](10-Introduction.md)
+
+[Course overview](20-Overview.md)
