@@ -1,24 +1,27 @@
 ---
-document_id: "university_art_history_en:_index"
-series_id: "university_art_history_en:_index"
+document_id: university_art_history_en:_index
+series_id: university_art_history_en:_index
 series_part: 2
-document_version: "1.0.1"
-created: "2026-11-28"
-updated: "2026-12-01"
-title: "Course overview – Art History"
-author: "Stephan Kühn"
-document_type: "Course overview"
-project_name: "Learning Courses"
-course: "Art History"
-language: "en"
-group: "Course overview"
-study_level: "Bachelor foundations"
-study_role: "Core pathway"
-categories: ["Education/Learning Courses", "University/Art History"]
-keywords: ["Art History"]
-website: "https://monowlith.com"
-github: "https://github.com/monowlith-com/learning-courses-university-art-history-en"
-license: "CC BY-NC-SA 4.0 International"
+document_version: 1.1.0
+created: '2026-11-28'
+updated: '2026-12-03'
+title: Course overview – Art History
+author: Stephan Kühn
+document_type: Course overview
+project_name: Learning Courses
+course: Art History
+language: en
+group: Course overview
+study_level: Bachelor foundations
+study_role: Core pathway
+categories:
+- Education/Learning Courses
+- University/Art History
+keywords:
+- Art History
+website: https://monowlith.com
+github: https://github.com/monowlith-com/learning-courses-university-art-history-en
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Course overview – Art History {#kurseinstieg}
@@ -29,7 +32,7 @@ This course is for beginning university students and anyone who wants to investi
 
 ## Outcomes and scope {#S2}
 
-You will describe images, objects and spaces, assess material evidence, develop historical questions and support conclusions. There are two lessons in each of 13 modules. The 22 core lessons introduce methods and case studies, two advanced lessons cover the canon and digital collections, and two project lessons combine object study and exhibition writing. Allow 30–45 minutes per lesson and 6–10 hours for the project. The self-study course carries no academic credit.
+You will describe images, objects and spaces, assess material evidence, develop historical questions and support conclusions. There are 31 lessons across 15 modules. The 22 core lessons introduce methods and case studies, two advanced lessons cover the canon and digital collections, and two project lessons combine object study and exhibition writing. Five further lessons offer global cases, a research bridge and Master-level studies. Allow 30–45 minutes per lesson and 6–10 hours for the project. The self-study course carries no academic credit.
 
 ## Modules and lessons {#S3}
 
@@ -72,6 +75,13 @@ You will describe images, objects and spaces, assess material evidence, develop 
 - **M13 – Capstone project** · Capstone
   Plan, write and revise a documented comparative study of 900–1,200 words using explicit criteria.  
   [M13-L1 – Capstone I: comparative object study](30-M13-L01.md) · [M13-L2 – Capstone II: exhibition text and review](30-M13-L02.md)
+
+- **M14 – Global historical studies** · Elective depth
+  Compare two Buddhist sculptures through material, iconography, regional context and limits of dating.  
+  [M14-L1 – Buddhist sculpture: Gandhara and Mathura](30-M14-L01.md) · [M14-L2 – Maya ceramics: vessel, image and writing](30-M14-L02.md)
+- **M15 – Research and time-based art** · Bridge, Master core and elective
+  Compare competing art-historical explanations using an evidence matrix and develop a revisable research argument.  
+  [M15-L1 – Historiography and competing explanations](30-M15-L01.md) · [M15-L2 – Research design: corpus, literature and comparison](30-M15-L02.md) · [M15-L3 – Performance and installation: changing work identity](30-M15-L03.md)
 
 ## Pathway and references {#S4}
 

@@ -1,24 +1,27 @@
 ---
-document_id: "university_art_history_en:sources"
-series_id: "university_art_history_en:_index"
-series_part: 30
-document_version: "1.0.1"
-created: "2026-11-28"
-updated: "2026-12-01"
-title: "Sources – Art History"
-author: "Stephan Kühn"
-document_type: "Sources"
-project_name: "Learning Courses"
-course: "Art History"
-language: "en"
-group: "Art History"
-study_level: "Bachelor foundations"
-study_role: "Core pathway"
-categories: ["Education/Learning Courses", "University/Art History"]
-keywords: ["Art History"]
-website: "https://monowlith.com"
-github: "https://github.com/monowlith-com/learning-courses-university-art-history-en"
-license: "CC BY-NC-SA 4.0 International"
+document_id: university_art_history_en:sources
+series_id: university_art_history_en:_index
+series_part: 35
+document_version: 1.1.0
+created: '2026-11-28'
+updated: '2026-12-03'
+title: Sources – Art History
+author: Stephan Kühn
+document_type: Sources
+project_name: Learning Courses
+course: Art History
+language: en
+group: Art History
+study_level: Bachelor foundations
+study_role: Core pathway
+categories:
+- Education/Learning Courses
+- University/Art History
+keywords:
+- Art History
+website: https://monowlith.com
+github: https://github.com/monowlith-com/learning-courses-university-art-history-en
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Sources – Art History {#quellenverzeichnis}
@@ -52,10 +55,28 @@ license: "CC BY-NC-SA 4.0 International"
 - [The Metropolitan Museum of Art – Cubism](https://www.metmuseum.org/essays/cubism) · Analytical and synthetic works, examples and collage · Last accessed: 2026-11-28 · Used in [M10-L1 – Cubism: fragmentation, viewpoint and collage](30-M10-L01.md)
 - [The Metropolitan Museum of Art – Marcel Duchamp (1887–1968)](https://www.metmuseum.org/essays/marcel-duchamp-1887-1968) · History and institutional context of the readymades · Last accessed: 2026-11-28 · Used in [M10-L2 – Readymade, institution and work identity](30-M10-L02.md)
 - [The Museum of Modern Art – Readymade](https://www.moma.org/collection/terms/readymade) · Definition and collection examples · Last accessed: 2026-11-28 · Used in [M10-L2 – Readymade, institution and work identity](30-M10-L02.md)
-- [J. Paul Getty Museum – Research on Museum Collection Provenance](https://www.getty.edu/museum/provenance/) · Methods and collection examples of provenance research · Last accessed: 2026-11-28 · Used in [M11-L1 – Provenance: events, source types and gaps](30-M11-L01.md), [M13-L2 – Capstone II: exhibition text and review](30-M13-L02.md)
+- [J. Paul Getty Museum – Research on Museum Collection Provenance](https://www.getty.edu/museum/provenance/) · Methods and collection examples of provenance research · Last accessed: 2026-12-03 · Used in [M11-L1 – Provenance: events, source types and gaps](30-M11-L01.md), [M13-L2 – Capstone II: exhibition text and review](30-M13-L02.md), [M15-L1 – Historiography and competing explanations](30-M15-L01.md)
 - [Smithsonian Institution – Open Access FAQ](https://www.si.edu/openaccess/faq) · Open data, individual media and terms of use · Last accessed: 2026-11-28 · Used in [M12-L2 – Digital collections: data model, derivative and selection bias](30-M12-L02.md), [M13-L2 – Capstone II: exhibition text and review](30-M13-L02.md) · [Introduction](10-Introduction.md)
 - [The Metropolitan Museum of Art – Velázquez: Juan de Pareja (ca. 1608–1670)](https://www.metmuseum.org/art/collection/search/437869) · Image, dating and biography of the sitter · Last accessed: 2026-11-28 · Used in [M7-L2 – Velázquez and Juan de Pareja: portraiture and social position](30-M07-L02.md)
 - [The Museum of Modern Art – Guerrilla Girls](https://www.moma.org/research/library/library-highlights-guerrilla-girls) · Interventions, institutional critiques and publications by the Guerrilla Girls · Last accessed: 2026-11-28 · Used in [M12-L1 – Canon and institution: feminist and social-historical questions](30-M12-L01.md) · [Introduction](10-Introduction.md)
 - [The Metropolitan Museum of Art – Cristoforo Solari: Saint Catherine of Alexandria](https://www.metmuseum.org/art/collection/search/238957) · Object description and the wheel attribute · Last accessed: 2026-11-28 · Used in [M1-L2 – Iconography and historical interpretation](30-M01-L02.md) · [Introduction](10-Introduction.md)
+
+- [The Metropolitan Museum of Art – Gandhara](https://www.metmuseum.org/essays/gandhara) · Religious contexts, sculpture and connections · Last accessed: 2026-12-03 · Used in [M14-L1 – Buddhist sculpture: Gandhara and Mathura](30-M14-L01.md)
+
+- [The Metropolitan Museum of Art – Standing Buddha](https://www.metmuseum.org/art/collection/search/38820) · Object data, gesture and base relief · Last accessed: 2026-12-03 · Used in [M14-L1 – Buddhist sculpture: Gandhara and Mathura](30-M14-L01.md)
+
+- [The Metropolitan Museum of Art – Standing Buddha Offering Protection](https://www.metmuseum.org/art/collection/search/38198) · Mathura, dating and iconography · Last accessed: 2026-12-03 · Used in [M14-L1 – Buddhist sculpture: Gandhara and Mathura](30-M14-L01.md)
+
+- [The Metropolitan Museum of Art – Vessel with throne scene](https://www.metmuseum.org/art/collection/search/318662) · Vessel technique, pictorial arrangement and courtly use · Last accessed: 2026-12-03 · Used in [M14-L2 – Maya ceramics: vessel, image and writing](30-M14-L02.md)
+
+- [Stanford University – Art History Major/Minor](https://art.stanford.edu/academics/undergraduate-programs/art-history-majorminor) · Methods, historiography and distribution of electives · Last accessed: 2026-12-03 · Used in [M15-L1 – Historiography and competing explanations](30-M15-L01.md)
+
+- [Universität Zürich – Specialized Master of Arts: Art History in a Global Context](https://www.khist.uzh.ch/de/studies/studyprograms/spezialisiert/global.html) · Theories, spaces and transcultural perspectives · Last accessed: 2026-12-03 · Used in [M15-L1 – Historiography and competing explanations](30-M15-L01.md), [M15-L2 – Research design: corpus, literature and comparison](30-M15-L02.md)
+
+- [University College London – MA History of Art](https://www.ucl.ac.uk/social-historical-sciences/art-history/study/postgraduate/ma-history-art) · Methods, critical debates and independent research · Last accessed: 2026-12-03 · Used in [M15-L2 – Research design: corpus, literature and comparison](30-M15-L02.md)
+
+- [The Courtauld – BA History of Art](https://courtauld.ac.uk/explore-our-courses/undergraduate/ba-history-of-art/) · Methods, global cases and research practice · Last accessed: 2026-12-03 · Used in [M15-L2 – Research design: corpus, literature and comparison](30-M15-L02.md), [M15-L3 – Performance and installation: changing work identity](30-M15-L03.md)
+
+- [The Museum of Modern Art – Documentation Diaries: Re-creating the Performance](https://production-gcp.moma.org/explore/inside_out/2010/02/01/documentation-diaries-re-creating-the-performance/) · Mirage, documentation and preservation of time-based art · Last accessed: 2026-12-03 · Used in [M15-L3 – Performance and installation: changing work identity](30-M15-L03.md)
 
 [Course overview](20-Overview.md)
