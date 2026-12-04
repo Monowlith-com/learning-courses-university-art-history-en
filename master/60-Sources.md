@@ -1,10 +1,10 @@
 ---
 document_id: university_art_history_en:sources
 series_id: university_art_history_en:_index
-series_part: 35
-document_version: 1.1.0
+series_part: 55
+document_version: 1.1.2
 created: '2026-11-28'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: Sources – Art History
 author: Stephan Kühn
 document_type: Sources
@@ -33,6 +33,11 @@ license: CC BY-NC-SA 4.0 International
 - [University of Oxford – First Year (Prelims)](https://www.hoa.ox.ac.uk/first-year-prelims) · Introductory methods, architecture and object-based work · Last accessed: 2026-11-28 · Used in [M13-L1 – Capstone I: comparative object study](30-M13-L01.md), [Study path](50-Study-Path.md) · [Introduction](10-Introduction.md)
 - [University College London – BA Modules 2026–27](https://www.ucl.ac.uk/social-historical-sciences/art-history/study/undergraduate/ba-modules-2026-27) · Thematic and methods modules and the materials pathway · Last accessed: 2026-11-28 · Used in [M13-L2 – Capstone II: exhibition text and review](30-M13-L02.md), [Study path](50-Study-Path.md)
 - [Freie Universität Berlin – Master Kunstgeschichte im globalen Kontext: Aufbau](https://www.fu-berlin.de/studium/studienangebot/master/kunstgeschichte_europa_amerika/_inhaltselemente/aufbau/index.html) · Master’s structure, specialisation and project work · Last accessed: 2026-11-28 · Used in [M12-L1 – Canon and institution: feminist and social-historical questions](30-M12-L01.md), [Study path](50-Study-Path.md) · [Introduction](10-Introduction.md)
+
+- [Humboldt-Universität zu Berlin – Bachelor Kunstgeschichte](https://www.kunstgeschichte.hu-berlin.de/studium/ba-studiengang/) · Methods, periods, field visits and capstone · Last accessed: 2026-12-04 · Used in [Study path](50-Study-Path.md)
+- [Humboldt-Universität zu Berlin – Master Kunstgeschichte](https://www.kunstgeschichte.hu-berlin.de/studium/ma-studiengang/) · Spaces, materials, theory and practice · Last accessed: 2026-12-04 · Used in [Study path](50-Study-Path.md)
+- [University of Oxford – History of Art BA](https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/history-of-art) · Core study, object work and options · Last accessed: 2026-12-04 · Used in [Study path](50-Study-Path.md)
+- [University of Oxford – MSt History of Art and Visual Culture](https://www.ox.ac.uk/admissions/graduate/courses/mst-history-art-and-visual-culture) · Methods, specialization and research · Last accessed: 2026-12-04 · Used in [Study path](50-Study-Path.md)
 
 ## Subject sources and collection records {#S2}
 
@@ -80,3 +85,27 @@ license: CC BY-NC-SA 4.0 International
 - [The Museum of Modern Art – Documentation Diaries: Re-creating the Performance](https://production-gcp.moma.org/explore/inside_out/2010/02/01/documentation-diaries-re-creating-the-performance/) · Mirage, documentation and preservation of time-based art · Last accessed: 2026-12-03 · Used in [M15-L3 – Performance and installation: changing work identity](30-M15-L03.md)
 
 [Course overview](20-Overview.md)
+
+- [The Metropolitan Museum of Art – Art of the Islamic World, Image 4: Mihrab](https://www.metmuseum.org/de/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-one/featured-works-of-art/image-4) · Function, materials and provenance of the prayer niche from Isfahan · Last accessed: 2026-12-04 · Used in [M16-L1 – Islamic architecture: prayer niche, ornament and script](30-M16-L01.md)
+- [Historic England – Drawing for Understanding: Creating Interpretive Drawings of Historic Buildings](https://historicengland.org.uk/images-books/publications/drawing-for-understanding/) · Analytical building recording alongside photographs and reports · Last accessed: 2026-12-04 · Used in [M16-L2 – Historic building recording: phases and relative chronology](30-M16-L02.md)
+- [Historic England – Understanding Historic Buildings: A Guide to Good Recording Practice](https://historicengland.org.uk/images-books/publications/understanding-historic-buildings/) · Recording practice and building history · Last accessed: 2026-12-04 · Used in [M16-L2 – Historic building recording: phases and relative chronology](30-M16-L02.md)
+
+- [Smarthistory – Palette of King Narmer](https://smarthistory.org/palette-of-king-narmer/) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M17-L1](30-M17-L01.md)
+- [Smarthistory – Perforated Relief of Ur-Nanshe](https://smarthistory.org/perforated-relief-of-ur-nanshe/) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M17-L2](30-M17-L02.md)
+- [Smarthistory – Great Zimbabwe](https://smarthistory.org/great-zimbabwe/) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M17-L3](30-M17-L03.md)
+- [Metropolitan Museum of Art – Singing the Gods: Devotional Poetry in Tamil Temples](https://www.metmuseum.org/perspectives/singing-the-gods-devotional-poetry-in-tamil-temples) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M18-L1](30-M18-L01.md)
+- [Smarthistory – Angkor Wat](https://smarthistory.org/angkor-wat/) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M18-L2](30-M18-L02.md)
+- [Metropolitan Museum of Art – The Arts of the Book in the Islamic World, 1600–1800](https://www.metmuseum.org/de/essays/the-arts-of-the-book-in-the-islamic-world-1600-1800) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M18-L3](30-M18-L03.md)
+- [Metropolitan Museum of Art – Chinese Painting](https://www.metmuseum.org/de/essays/chinese-painting) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M19-L1](30-M19-L01.md)
+- [Metropolitan Museum of Art – Art of the Korean Renaissance, 1400–1600](https://www.metmuseum.org/essays/art-of-the-korean-renaissance-1400-1600) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M19-L2](30-M19-L02.md)
+- [Freie Universität Berlin – Fach Ostasiatische Kunstgeschichte](https://www.geschkult.fu-berlin.de/e/khi/schwerpunkte/abteilung_ostasien/fach/index.html) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M19-L3](30-M19-L03.md)
+- [Smarthistory – Power Figure (Nkisi Nkondi), Kongo peoples](https://smarthistory.org/nkisi-nkondi-kongo-people/) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M20-L1](30-M20-L01.md)
+- [Smarthistory – Kente cloth](https://smarthistory.org/kente-cloth) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M20-L2](30-M20-L02.md)
+- [Smarthistory – The Wari Empire, an introduction](https://smarthistory.org/wari-empire/) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M20-L3](30-M20-L03.md)
+- [Smarthistory – Rapa Nui Moai](https://smarthistory.org/easter-island-moai/) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M21-L1](30-M21-L01.md)
+- [Smarthistory – Victor Jupurrula Ross, Yarla Jukurrpa (Bush Potato Dreaming)](https://smarthistory.org/victor-jupurrula-ross-yarla-jukurrpa-bush-potato-dreaming/) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M21-L2](30-M21-L02.md)
+- [Freie Universität Berlin – Kunstgeschichte im globalen Kontext, Schwerpunkt Afrika](https://www.fu-berlin.de/studium/studienangebot/master/kunstgeschichte_afrika/index.html) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M21-L3](30-M21-L03.md)
+- [Smarthistory – Jacques-Louis David, Oath of the Horatii](https://smarthistory.org/jacques-louis-david-oath-of-the-horatii/) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M22-L1](30-M22-L01.md)
+- [Smarthistory – A beginner’s guide to Rococo art](https://smarthistory.org/a-beginners-guide-to-rococo-art/) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M22-L1](30-M22-L01.md)
+- [Metropolitan Museum of Art – Surrealism Beyond Borders, visiting guide](https://www.metmuseum.org/de/exhibitions/surrealism-beyond-borders/visiting-guide) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M22-L2](30-M22-L02.md)
+- [National Gallery of Art – Dutch Paintings of the Seventeenth Century: Still Life, c. 1660, Technical Summary](https://www.nga.gov/research/publications/online-editions/dutch-paintings-seventeenth-century-still-life-c-1660) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M22-L3](30-M22-L03.md)

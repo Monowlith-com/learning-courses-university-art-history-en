@@ -2,9 +2,9 @@
 document_id: "university_art_history_en:introduction"
 series_id: "university_art_history_en:_index"
 series_part: 1
-document_version: "1.0.0"
+document_version: 1.0.1
 created: "2026-12-01"
-updated: "2026-12-01"
+updated: '2026-12-04'
 title: "Introduction – Art History"
 author: "Stephan Kühn"
 document_type: "Introduction"
@@ -42,6 +42,8 @@ What can actually be observed in an object? How was it made, used and perceived?
 ## Foundations and fields {#S5}
 
 Formal analysis investigates composition, colour, scale and spatial relationships. Iconography contextualises motifs and attributes through historical image traditions. Material and technical histories examine production and change; architectural history examines buildings, space and use. Provenance research investigates histories of ownership and possession.
+
+M16-L1 extends M14 to Islamic architecture; study it after M4-L2. M16-L2 assumes M2-L2 and M15-L2 and offers a Master elective. Extend the object study with a spatial functional analysis or a building-phase record that explicitly identifies unresolved evidence.
 
 ## Methods and reasoning {#S6}
 

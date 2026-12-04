@@ -2,9 +2,9 @@
 document_id: university_art_history_en:_index
 series_id: university_art_history_en:_index
 series_part: 2
-document_version: 1.1.0
+document_version: 1.1.2
 created: '2026-11-28'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: Course overview – Art History
 author: Stephan Kühn
 document_type: Course overview
@@ -32,7 +32,7 @@ This course is for beginning university students and anyone who wants to investi
 
 ## Outcomes and scope {#S2}
 
-You will describe images, objects and spaces, assess material evidence, develop historical questions and support conclusions. There are 31 lessons across 15 modules. The 22 core lessons introduce methods and case studies, two advanced lessons cover the canon and digital collections, and two project lessons combine object study and exhibition writing. Five further lessons offer global cases, a research bridge and Master-level studies. Allow 30–45 minutes per lesson and 6–10 hours for the project. The self-study course carries no academic credit.
+You will describe images, objects and spaces, assess material evidence, develop historical questions and support conclusions. There are 51 lessons across 22 modules. The 22 core lessons introduce methods and case studies, two advanced lessons cover the canon and digital collections, and two project lessons combine object study and exhibition writing. Five further lessons offer global cases, a research bridge and Master-level studies. Two further lessons cover Islamic architecture and historic building recording. Eighteen additional lessons examine art in Africa, West, South, Southeast and East Asia, the Andes and Oceania, as well as transcultural comparison, representation and technical art history. Allow 30–45 minutes per lesson and 6–10 hours for the project. The self-study course carries no academic credit.
 
 ## Modules and lessons {#S3}
 
@@ -82,6 +82,46 @@ You will describe images, objects and spaces, assess material evidence, develop 
 - **M15 – Research and time-based art** · Bridge, Master core and elective
   Compare competing art-historical explanations using an evidence matrix and develop a revisable research argument.  
   [M15-L1 – Historiography and competing explanations](30-M15-L01.md) · [M15-L2 – Research design: corpus, literature and comparison](30-M15-L02.md) · [M15-L3 – Performance and installation: changing work identity](30-M15-L03.md)
+
+- **M16 – Architecture and heritage research** · Elective depth
+  M16-L1 extends M14 to Islamic architecture; study it after M4-L2. M16-L2 assumes M2-L2 and M15-L2 and offers a Master elective. Extend the object study with a spatial functional analysis or a building-phase record that explicitly identifies unresolved evidence.  
+  [M16-L1 – Islamic architecture: prayer niche, ornament and script](30-M16-L01.md) · [M16-L2 – Historic building recording: phases and relative chronology](30-M16-L02.md)
+
+### M17 – Art centers in Africa and West Asia
+
+- [M17-L1 – Ancient Egypt: pictorial order, ritual and kingship](30-M17-L01.md) – Distinguish pictorial conventions from historical interpretations of function.
+- [M17-L2 – Mesopotamia: city, votive image and power](30-M17-L02.md) – Reconstruct votive function and pictorial order in Early Dynastic objects.
+- [M17-L3 – Great Zimbabwe: stone architecture and trade networks](30-M17-L03.md) – Evaluate masonry, spatial organization and trade as distinct types of evidence.
+
+### M18 – South and Southeast Asia: image, ritual and architecture
+
+- [M18-L1 – Chola bronzes: sculpture in motion](30-M18-L01.md) – Distinguish material, casting, iconography and ritual movement in South Indian sculpture.
+- [M18-L2 – Angkor Wat: temple mountain, relief and spatial sequence](30-M18-L02.md) – Analyze axiality, hierarchical spatial organization and narrative reliefs in the Angkor context.
+- [M18-L3 – Persian and Mughal arts of the book](30-M18-L03.md) – Investigate manuscript painting as the interaction of text, image, workshop and patronage.
+
+### M19 – East Asia: painting and ceramics
+
+- [M19-L1 – Chinese landscape painting: scroll, brush and inscription](30-M19-L01.md) – Analyze support, sequential viewing and inscription as components of landscape painting.
+- [M19-L2 – Korean ceramics: celadon, buncheong and porcelain](30-M19-L02.md) – Describe vessel form, decoration, glaze and historical use separately.
+- [M19-L3 – Transcultural comparison: transfer and local adaptation](30-M19-L03.md) – Test transfer hypotheses through chronology, contact and technical evidence.
+
+### M20 – Africa and the Andes: media and contexts: media and contexts
+
+- [M20-L1 – Kongo: minkisi, material and action](30-M20-L01.md) – Analyze minkisi as historically situated material and social objects.
+- [M20-L2 – Asante kente: textile, status and circulation](30-M20-L02.md) – Explain strip weaving, pattern organization and changing social meanings.
+- [M20-L3 – Andean textiles: Wari, material and social order](30-M20-L03.md) – Connect textile structure and motif repetition with production, circulation and status.
+
+### M21 – Oceania and Indigenous contemporary art
+
+- [M21-L1 – Rapa Nui: moai, ancestors and place](30-M21-L01.md) – Consider monument, platform and landscape together in historical context.
+- [M21-L2 – Australian Indigenous art: Country and image rights](30-M21-L02.md) – Connect analysis of contemporary Indigenous art with authorship, place and access rights.
+- [M21-L3 – Museum representation and participatory object research](30-M21-L03.md) – Reflect on museum interpretive authority and design transparent participatory research.
+
+### M22 – European and global modernity: advanced image analysis
+
+- [M22-L1 – Rococo and Neoclassicism: patronage, style and public sphere](30-M22-L01.md) – Connect stylistic features with patronage and reception without homogenizing periods.
+- [M22-L2 – Surrealism in transnational networks](30-M22-L02.md) – Compare automatism, montage and transnational circulation in selected cases.
+- [M22-L3 – Technical art history: infrared, X-rays and XRF](30-M22-L03.md) – Interpret different examination signals and distinguish evidence from attribution.
 
 ## Pathway and references {#S4}
 
